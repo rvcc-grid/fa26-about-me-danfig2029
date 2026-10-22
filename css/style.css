@@ -20,7 +20,54 @@ header, #hero {
     border:3px solid black;
     border: radius 20px;
 }
-
+#bio {
+    text-align:center;
+}
 #hero img {
     width: 300px;
+    max: width 100%;
+}
+/* hobbies */
+#hobbies ul li:nth-child(even) {
+    color:rgb(237, 240, 240);
+}
+#hobbies {
+    text-align:center;
+}
+/* Gallery */ 
+#Gallery figure {
+    align-items:center;
+}
+#Gallery {
+    padding:0;
+}
+#Gallery img {
+    max-width:100%;
+}
+#Gallery hr {
+    border:black;
+    border-top: 3px solid black;
+}
+/* Article */
+/* *{border:1px solid black;} */
+#lit {
+    margin-bottom: 8rem;
+}
+#lit div {
+    padding:2rem;
+    max-width:700px;
+   margin: 0 auto;
+}
+#Gallery  {
+    text-align:center;
+}
+JSN, .MCGREGOR, .striper {
+  display: flex;
+  flex-direction: column; /* Stacks the image and caption vertically */
+  align-items: center;    /* Centers both items horizontally */
+  text-align: center;     /* Ensures the caption text itself is centered */
+  margin: 0 auto;         /* Centers the entire container inside the body */
+}
+#lit h2 {
+    text-align:center;
 }
