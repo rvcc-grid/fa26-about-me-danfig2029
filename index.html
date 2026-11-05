@@ -1,116 +1,174 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
         rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Step 1: Center Hobbies on all screen sizes */
+
+        #hobbies {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        #hobbies h2 {
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        #hobbies ul {
+            margin-top: 5px;
+        }
+
+        /* Step 2: Photo Gallery */
+
+        #Gallery h2 {
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        #Gallery figure {
+            margin: 20px auto;
+        }
+
+        #Gallery img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Tablet and larger screens - 960px / 60em */
+
+        @media screen and (min-width: 60em) {
+
+            #Gallery figure {
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                align-items: center;
+                gap: 20px;
+                margin: 30px auto;
+            }
+
+            #Gallery img {
+                width: 100%;
+            }
+
+            #Gallery figcaption {
+                text-align: center;
+                padding: 15px;
+            }
+        }
+
+    </style>
 </head>
 
 <body>
-    <!--  The body element contains all stuff shown to a visitor  -->
 
     <header>
-        <!-- the header shows the logo and the page title-->
         <img src="img/bob.svg" alt="A blue origami bird">
         <h1>About Me</h1>
-
-
     </header>
 
     <main>
-        <!-- The main tag envelopes important page content. -->
-        <section id="hero">
-            <!--Hero section, shows profile, image, name, location-->
-            <img src="img/avataaars.png" alt="A weird looking virtual avatar">
 
+        <section id="hero">
+            <img src="img/avataaars.png" alt="A weird looking virtual avatar">
 
             <div>
                 <p>Daniel Figurski</p>
                 <p>Lebanon, New Jersey</p>
             </div>
-
-
         </section>
 
         <section id="bio">
-            <!--bio section:not too personal!-->
-            <p>I want to be... </p>
+            <p>I want to be...</p>
             <ul>
                 <li>A Fisherman</li>
                 <li>Rich</li>
                 <li>On Vacation</li>
             </ul>
-
-
         </section>
+
+        <!-- Hobbies Section -->
         <section id="hobbies">
-            <!-- OUR HOBBIES-->
             <h2>Hobbies</h2>
             <ul>
                 <li>Sports</li>
                 <li>Watching UFC</li>
                 <li>Fishing</li>
             </ul>
-
         </section>
 
+        <!-- Photo Gallery Section -->
         <section id="Gallery">
-        <h2>Photo Gallery</h2>
-        <hr>
-        <figure class="striper">
-            <img src="img/Striper-640.jpg" alt="My favorite fish to catch">
-            <figcaption>My favorite fish to catch</figcaption>
-            
-            
-        </figure>
-        <figure class="JSN">
-            <img src="img/JSN2-2.jpg640px.jpg" alt="My Favorite Team and Favorite Player">
-            <figcaption>My favorite team and favorite player</figcaption>
-        </figure>
-        <figure class="MCGREGOR">
-            <img src="img/MCGREGOR-2-640.jpg" alt="My favorite fighter">
-            <figcaption>My favorite fighter</figcaption>
-        </figure>
+
+            <h2>Photo Gallery</h2>
+            <hr>
+
+            <figure class="striper">
+                <img src="img/Striper-640.jpg" alt="My favorite fish to catch">
+                <figcaption>My favorite fish to catch</figcaption>
+            </figure>
+
+            <figure class="JSN">
+                <img src="img/JSN2-2.jpg640px.jpg" alt="My Favorite Team and Favorite Player">
+                <figcaption>My favorite team and favorite player</figcaption>
+            </figure>
+
+            <figure class="MCGREGOR">
+                <img src="img/MCGREGOR-2-640.jpg" alt="My favorite fighter">
+                <figcaption>My favorite fighter</figcaption>
+            </figure>
+
         </section>
 
         <article id="lit">
             <h2>Working Title</h2>
+
             <div>
-                <p>We passed a few sad hours until eleven o'clock, when the trial was to commence. My father and the
+                <p>
+                    We passed a few sad hours until eleven o'clock, when the trial was to commence. My father and the
                     rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the
                     whole of this wretched mockery of justice I suffered living torture. It was to be decided whether
-                    the result of my curiosity and lawless devices would cause the death of two of my fellow beings.</p>
+                    the result of my curiosity and lawless devices would cause the death of two of my fellow beings.
+                </p>
 
-                <p>The moon had disappeared from the night, and again, with a lessened form, showed itself, while I
+                <p>
+                    The moon had disappeared from the night, and again, with a lessened form, showed itself, while I
                     still remained in the forest. My sensations had by this time become distinct, and my mind received
                     every day additional ideas. My eyes became accustomed to the light and to perceive objects in their
-                    right forms; I distinguished the insect from the herb, and by degrees, one herb from another.</p>
+                    right forms; I distinguished the insect from the herb, and by degrees, one herb from another.
+                </p>
 
-                <p>I passed the summer thus engaged in my laboratory. The leaves of that year had withered before my
+                <p>
+                    I passed the summer thus engaged in my laboratory. The leaves of that year had withered before my
                     work drew near to a close, and now every day showed me more plainly how well I had succeeded. But my
                     enthusiasm was checked by my anxiety, and I appeared rather like one doomed by slavery to toil in
-                    the mines, or any other unwholesome trade than an artist occupied by his favourite employment.</p>
+                    the mines, or any other unwholesome trade than an artist occupied by his favourite employment.
+                </p>
             </div>
 
         </article>
 
-
     </main>
+
     <footer>
         &copy; 2026 Daniel Figurski
     </footer>
 
-
-
 </body>
-
 </html>
