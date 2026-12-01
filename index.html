@@ -176,6 +176,76 @@
         <iframe id="myVideo" width="560" height="315" src="https://www.youtube.com/embed/cY_wPmNKJtI?si=aOaCNxfJI21-9-2t" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <figcaption>Short Screencast Video</figcaption>
     </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="https://api.web3forms.com/submit" method="POST">
+
+        <input type="hidden" name="access_key" value="0d209804-2022-49fb-b2c9-5481e63a7296">
+        <input type="hidden" name="subject" value="Response from About Me Form">
+<input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-danfig2029/thanks.html">
+
+        <fieldset>
+            <legend>Contact Form</legend>
+
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+                <label for="phone-type">Type of Phone:</label>
+                <select id="phone-type" name="phone-type">
+                    <option value="">Select one</option>
+                    <option value="mobile">Mobile</option>
+                    <option value="home">Home</option>
+                    <option value="work">Work</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" cols="30" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <p>Would you like a follow-up?</p>
+                <ul>
+                    <li>
+                        <input type="radio" id="yes" name="followup" value="yes">
+                        <label for="yes">Yes</label>
+                    </li>
+                    <li>
+                        <input type="radio" id="no" name="followup" value="no">
+                        <label for="no">No</label>
+                    </li>
+                </ul>
+            </div>
+            <div class="h-captcha" data-captcha="true"></div>
+
+            <button type="submit">Submit</button>
+
+        </fieldset>
+    </form>
+</section>
+            
+                
+
+
+            
+
+
+
+    </section>
 
         
 
@@ -184,7 +254,7 @@
     <footer>
         &copy; 2026 Daniel Figurski
     </footer>
-    
+    <script src="https://web3forms.com/client/script.js" async defer></script>
 
 </body>
 </html>

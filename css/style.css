@@ -191,3 +191,33 @@ header, #hero {
     font-style: italic;
     margin-top: 10px;
 }
+/* Contact Form */
+#contact {
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#contact fieldset {
+    padding: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+#contact button {
+    padding: 10px 20px;
+    margin-top: 10px;
+}
