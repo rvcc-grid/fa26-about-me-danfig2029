@@ -26,6 +26,12 @@ I used DM Sans for most of the text and Rubik for headings. Both came from Googl
 Citations
 
 I used Google Fonts, Web3Forms, and YouTube while creating my website. 
+RESEARCH,
+ MDN – Variable Fonts
+
+Google Fonts – CSS API Documentation
+
+W3C – CSS Fonts Module Level 4
 - UFC Photo: Josh Hedges / Zuffa LLC, via Getty Images. [Source](https://www.gettyimages.com.au/detail/news-photo/an-overhead-view-of-the-octagon-as-conor-mcgregor-of-news-photo/501168112)
 - Football Photo: Steven Bisig / Imagn Images, showing Jaxon Smith-Njigba celebrating against the Houston Texans on October 20, 2025. [Source](https://www.seahawks.com/news/seahawks-drive-of-the-game-an-80-yard-touchdown-drive-that-ends-with-crossbar-dunk-celebration)
 -striper photo: U.S. Fish and Wildlife Service. (n.d.). Striped bass (Morone saxatilis).

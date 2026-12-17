@@ -116,6 +116,20 @@ header, #hero {
 }
 
 /* Article */
+.light {
+    font-weight: 200;
+}
+
+
+
+.bold {
+    font-weight: 700;
+}
+
+.heavy {
+    font-weight: 900;
+}
+
 
 #lit {
     margin-bottom: 8rem;
